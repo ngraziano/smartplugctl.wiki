@@ -41,6 +41,10 @@ Liste des commandes
 * 07 Lecture programmes horaires
   * Example : 07:00:00:00
 
+* 09 ??
+  * Reponse (test avec 09000000) : 09:00:00:00:09:ff:ff:07:e1:00
+    * [7-8] 2017 ??
+
 * 0a Lecture historique horaire
 
 * 0b Lecture historique jours
