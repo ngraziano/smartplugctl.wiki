@@ -4,16 +4,20 @@ Liste des commandes
 
 * 01 Définir jour et heures ?
   * Example 01:00:13:39:13:13:01:07:e1:00:00:00:00 (peu avant 20h)
-    * [2] => 13 (heure)
-    * [3] => 57 (minute)
-    * [4] => 13 (seconde ?)
+    * [0] => 01 cmd
+    * [1] => 00
+    * [2] => 13 => heure
+    * [3] => 57 => minute
+    * [4] => 13 => seconde ?
     * [5] => 13 => jours 
     * [6] => 01 => Mois
     * [7-8] 07:01 => Année
+    * [9-12] 00
   * Reponse : 01:00:00
 
-* 02 Changement de nom
+* 02 Changement de nom (envoyé sur deux echanges)
   * Example : 02:00:70:72:69:73:65:66:66:00:00:00:00:00:00:00:00:00:00:00:00:00 (défini le nom à "priseff")
+    * [2- ] Nom de la prise TOTO : tester la longueur max.
   * Reponse : 02:00:00
 
 * 03 Changement d'etat 
@@ -23,6 +27,15 @@ Liste des commandes
 * 04 Lecture Status
   * Example : 04000000
   * Reponse : 04:00:01:00:00:00:34:ce:e9:00:84:00:00:00
+    * [0] 04 => cmd
+    * [1] 00
+    * [2] 01 =>Etat
+    * [3-6] 00000034 => Puissance
+    * [7] 00 ou valeur ??
+    * [8] ea ou e9 ??
+    * [9-10] 
+
+* 06 Écriture programmes horaires
 
 * 07 Lecture programmes horaires
   * Example : 07:00:00:00
