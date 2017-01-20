@@ -33,7 +33,7 @@ Liste des commandes
     * [2] 01 =>Etat
     * [3-6] 00000034 => Puissance
     * [7] 00 ou valeur ??
-    * [8] ea ou e9 ??
+    * [8] ea ou e9 => Volatage ?
     * [9-10] 
 
 * 06 Écriture programmes horaires
@@ -41,9 +41,11 @@ Liste des commandes
 * 07 Lecture programmes horaires
   * Example : 07:00:00:00
 
+* 08 Écrit des valeurs relu par 09
+
 * 09 ??
   * Reponse (test avec 09000000) : 09:00:00:00:09:ff:ff:07:e1:00
-    * [7-8] 2017 ??
+
 
 * 0a Lecture historique horaire
 
