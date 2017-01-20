@@ -17,7 +17,8 @@ Liste des commandes
 
 * 02 Changement de nom (envoyé sur deux echanges)
   * Example : 02:00:70:72:69:73:65:66:66:00:00:00:00:00:00:00:00:00:00:00:00:00 (défini le nom à "priseff")
-    * [2- ] Nom de la prise TODO : tester la longueur max.
+  * Example : 02:00:61:7a:65:72:74:79:75:69:6f:70:71:73:64:66:67:68 >> 6a:6b:6c:6d
+    * [2-21] Nom de la prise 
   * Reponse : 02:00:00
 
 * 03 Changement d'etat 
