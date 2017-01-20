@@ -64,6 +64,8 @@ Liste des commandes
   * Reponse (à 11:00:00:00) : 11:00:4d:4c:30:31:37:31:35:30:31:30:31:45:42:43:39:46:00:00
     * [2-17] ML017150101EBC9F  (les dernier chiffre corresponde à la MAC)
 
+* FF ?
+  * reponse (à FF:00:00:00) : ff:00:00:01:00:01
 
 
 
