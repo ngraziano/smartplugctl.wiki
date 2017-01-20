@@ -31,9 +31,8 @@ Liste des commandes
     * [0] 04 => cmd
     * [1] 00
     * [2] 01 =>Etat
-    * [3-6] 00000034 => Puissance
-    * [7] 00 ou valeur ??
-    * [8] ea ou e9 => Tension (V) (semble correspondre au voltmetre)?
+    * [4-7] 000034ce => Puissance mW
+    * [8] ea ou e9 => Tension (V) (semble correspondre en vérifiant au voltmetre)?
     * [9-10] 
 
 * 06 Écriture programmes horaires
