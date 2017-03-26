@@ -49,7 +49,12 @@ Liste des commandes
 
 * 0b Lecture historique jours
 
-* 0f Etat voyant ?
+* 0f Commande diverse 
+Reset ?
+  * Example 0f:00:00:00:00
+  * Reponse 0f:00:00:00
+
+Etat voyant ?
   * Example 0f:00:01:01:00
   * Example 0f:00:01:00:00
   * Reponse 0f:00:01:00
