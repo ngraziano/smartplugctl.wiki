@@ -50,7 +50,7 @@ Liste des commandes
 * 0b Lecture historique jours
 
 * 0f Commande diverse 
-Reset ?
+Reset Values
   * Example 0f:00:00:00:00
   * Reponse 0f:00:00:00
 
@@ -58,6 +58,12 @@ Etat voyant ?
   * Example 0f:00:01:01:00
   * Example 0f:00:01:00:00
   * Reponse 0f:00:01:00
+
+Inconnu
+  * Example 0f:00:02:01:00
+
+Inconnu
+  * Example 0f:00:03:0a:01
 
 
 * 10 Lecture info (voyant d'activité ?)
